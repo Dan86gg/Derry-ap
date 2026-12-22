@@ -1,734 +1,236 @@
+
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="DERRY APK - Download Game Android, APK, Aplikasi, dan Tutorial Android terbaru secara gratis.">
-  <title>DERRY APK - Download Game & APK Android</title>
-  <style>
-    /* ===== RESET & BASE ===== */
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DERRY APK - Link Download</title>
 
-    :root {
-      --primary: #2563eb;
-      --primary-dark: #1d4ed8;
-      --secondary: #0f172a;
-      --accent: #22c55e;
-      --bg: #f8fafc;
-      --card-bg: #ffffff;
-      --text: #1e293b;
-      --text-light: #64748b;
-      --border: #e2e8f0;
-      --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
-      --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1);
-      --radius: 12px;
-    }
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-    body {
-      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.6;
-      min-height: 100vh;
-    }
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #050b1c, #101d3d, #07152d);
+    color: white;
+    min-height: 100vh;
+    padding: 25px 15px;
+}
 
-    a {
-      text-decoration: none;
-      color: inherit;
-    }
+.container {
+    max-width: 650px;
+    margin: auto;
+}
 
-    img {
-      max-width: 100%;
-      display: block;
-    }
+.header {
+    text-align: center;
+    padding: 25px 10px;
+}
 
-    /* ===== HEADER ===== */
-    .header {
-      background: var(--secondary);
-      color: white;
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      box-shadow: var(--shadow);
-    }
+.logo {
+    font-size: 32px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    color: #45b8ff;
+    text-shadow: 0 0 15px #168bff;
+}
 
-    .header-inner {
-      max-width: 1200px;
-      margin: 0 auto;
-      padding: 0 16px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      height: 56px;
-    }
+.header p {
+    color: #bdcde5;
+    margin-top: 10px;
+    font-size: 14px;
+}
 
-    .logo {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      font-size: 1.25rem;
-      font-weight: 700;
-    }
+.card {
+    background: rgba(20, 39, 73, 0.9);
+    border: 1px solid rgba(74, 161, 255, 0.35);
+    border-radius: 18px;
+    padding: 24px 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+}
 
-    .logo span {
-      color: var(--accent);
-    }
+h1 {
+    color: #55bdff;
+    font-size: 25px;
+    text-align: center;
+    margin-bottom: 15px;
+}
 
-    .logo-icon {
-      width: 34px;
-      height: 34px;
-      background: var(--primary);
-      border-radius: 8px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 1.1rem;
-    }
+h2 {
+    color: #65c5ff;
+    font-size: 19px;
+    margin-bottom: 13px;
+}
 
-    /* Search */
-    .search-box {
-      display: none;
-      align-items: center;
-      background: rgba(255, 255, 255, 0.1);
-      border-radius: 8px;
-      padding: 6px 12px;
-      width: 100%;
-      position: absolute;
-      top: 56px;
-      left: 0;
-      right: 0;
-      z-index: 99;
-      border-radius: 0;
-      background: var(--secondary);
-    }
+p {
+    color: #dce8f8;
+    line-height: 1.7;
+    font-size: 14px;
+}
 
-    .search-box.mobile-open {
-      display: flex;
-    }
+.center {
+    text-align: center;
+}
 
-    .search-box input {
-      background: transparent;
-      border: none;
-      outline: none;
-      color: white;
-      width: 100%;
-      font-size: 0.95rem;
-      padding: 8px;
-    }
+.note {
+    background: rgba(0, 136, 255, 0.12);
+    border-left: 4px solid #32aaff;
+    padding: 13px;
+    border-radius: 8px;
+    margin-top: 15px;
+}
 
-    .search-box input::placeholder {
-      color: rgba(255, 255, 255, 0.6);
-    }
+.price {
+    color: #ffd45c;
+    font-size: 25px;
+    font-weight: bold;
+    margin: 12px 0;
+}
 
-    .search-box button {
-      background: none;
-      border: none;
-      color: white;
-      cursor: pointer;
-      font-size: 1.1rem;
-      padding: 4px;
-    }
+.download-btn {
+    display: block;
+    width: 100%;
+    text-align: center;
+    text-decoration: none;
+    background: linear-gradient(90deg, #087cff, #25baff);
+    color: white;
+    padding: 15px;
+    border-radius: 12px;
+    font-weight: bold;
+    margin-top: 18px;
+    transition: 0.2s;
+}
 
-    .menu-btn {
-      display: block;
-      background: none;
-      border: none;
-      color: white;
-      font-size: 1.5rem;
-      cursor: pointer;
-    }
+.download-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 18px rgba(0, 145, 255, 0.4);
+}
 
-    /* ===== NAV ===== */
-    .nav {
-      background: white;
-      border-bottom: 1px solid var(--border);
-    }
+.alternative {
+    background: rgba(255,255,255,0.05);
+    padding: 15px;
+    border-radius: 12px;
+    margin-top: 15px;
+}
 
-    .nav-inner {
-      max-width: 1200px;
-      margin: 0 auto;
-      padding: 0 8px;
-      display: flex;
-      gap: 0;
-      overflow-x: auto;
-      -webkit-overflow-scrolling: touch;
-    }
-
-    .nav-link {
-      padding: 12px 14px;
-      font-weight: 500;
-      color: var(--text-light);
-      border-bottom: 3px solid transparent;
-      white-space: nowrap;
-      transition: all 0.2s;
-      font-size: 0.9rem;
-      cursor: pointer;
-    }
-
-    .nav-link:hover,
-    .nav-link.active {
-      color: var(--primary);
-      border-bottom-color: var(--primary);
-    }
-
-    /* ===== MAIN ===== */
-    .main {
-      max-width: 1200px;
-      margin: 0 auto;
-      padding: 20px 14px;
-    }
-
-    /* Hero */
-    .hero {
-      background: linear-gradient(135deg, var(--primary) 0%, #7c3aed 100%);
-      border-radius: var(--radius);
-      padding: 24px 16px;
-      color: white;
-      margin-bottom: 24px;
-      text-align: center;
-    }
-
-    .hero h1 {
-      font-size: 1.35rem;
-      margin-bottom: 6px;
-    }
-
-    .hero p {
-      opacity: 0.9;
-      font-size: 0.9rem;
-    }
-
-    /* Section title */
-    .section-title {
-      font-size: 1.2rem;
-      font-weight: 700;
-      margin-bottom: 14px;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .section-title::before {
-      content: '';
-      width: 4px;
-      height: 20px;
-      background: var(--primary);
-      border-radius: 2px;
-    }
-
-    /* ===== ARTICLE GRID ===== */
-    .article-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 16px;
-      margin-bottom: 40px;
-    }
-
-    .article-card {
-      background: var(--card-bg);
-      border-radius: var(--radius);
-      overflow: hidden;
-      box-shadow: var(--shadow);
-      transition: transform 0.2s, box-shadow 0.2s;
-      display: flex;
-      flex-direction: column;
-    }
-
-    .article-card:active {
-      transform: scale(0.98);
-    }
-
-    .article-card img {
-      width: 100%;
-      height: 170px;
-      object-fit: cover;
-      background: #e2e8f0;
-    }
-
-    .card-body {
-      padding: 14px;
-      flex: 1;
-      display: flex;
-      flex-direction: column;
-    }
-
-    .card-category {
-      display: inline-block;
-      font-size: 0.72rem;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.5px;
-      padding: 3px 10px;
-      border-radius: 20px;
-      margin-bottom: 8px;
-      width: fit-content;
-    }
-
-    .cat-game { background: #dbeafe; color: #1d4ed8; }
-    .cat-apk { background: #dcfce7; color: #15803d; }
-    .cat-aplikasi { background: #fef3c7; color: #b45309; }
-    .cat-tutorial { background: #f3e8ff; color: #7c3aed; }
-
-    .card-title {
-      font-size: 1.05rem;
-      font-weight: 600;
-      margin-bottom: 6px;
-      line-height: 1.4;
-    }
-
-    .card-desc {
-      font-size: 0.88rem;
-      color: var(--text-light);
-      margin-bottom: 12px;
-      flex: 1;
-    }
-
-    .card-meta {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      font-size: 0.8rem;
-      color: var(--text-light);
-    }
-
-    .card-btn {
-      display: inline-block;
-      background: var(--primary);
-      color: white;
-      padding: 8px 16px;
-      border-radius: 8px;
-      font-size: 0.85rem;
-      font-weight: 600;
-    }
-
-    /* ===== ARTICLE DETAIL ===== */
-    .article-detail-page {
-      display: none;
-    }
-
-    .article-detail-page.active {
-      display: block;
-    }
-
-    .home-page.hidden {
-      display: none;
-    }
-
-    .detail-img {
-      width: 100%;
-      height: 200px;
-      object-fit: cover;
-      background: #e2e8f0;
-      border-radius: var(--radius) var(--radius) 0 0;
-    }
-
-    .article-detail {
-      background: var(--card-bg);
-      border-radius: var(--radius);
-      box-shadow: var(--shadow);
-      overflow: hidden;
-    }
-
-    .detail-body {
-      padding: 20px 16px;
-    }
-
-    .detail-category {
-      display: inline-block;
-      font-size: 0.78rem;
-      font-weight: 600;
-      text-transform: uppercase;
-      padding: 4px 12px;
-      border-radius: 20px;
-      margin-bottom: 10px;
-    }
-
-    .detail-title {
-      font-size: 1.3rem;
-      font-weight: 700;
-      margin-bottom: 10px;
-      line-height: 1.3;
-    }
-
-    .detail-meta {
-      display: flex;
-      gap: 14px;
-      font-size: 0.85rem;
-      color: var(--text-light);
-      margin-bottom: 20px;
-      padding-bottom: 16px;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .detail-content {
-      font-size: 0.95rem;
-      line-height: 1.75;
-      margin-bottom: 24px;
-    }
-
-    .detail-content h3 {
-      margin: 18px 0 8px;
-      font-size: 1.1rem;
-    }
-
-    .detail-content ul {
-      margin: 10px 0 10px 18px;
-    }
-
-    .detail-content li {
-      margin-bottom: 5px;
-    }
-
-    .download-box {
-      background: #f0fdf4;
-      border: 1px solid #bbf7d0;
-      border-radius: var(--radius);
-      padding: 18px;
-      text-align: center;
-    }
-
-    .download-box h3 {
-      margin-bottom: 6px;
-      color: #15803d;
-      font-size: 1.1rem;
-    }
-
-    .download-box p {
-      font-size: 0.85rem;
-      color: var(--text-light);
-      margin-bottom: 14px;
-    }
-
-    .download-btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      background: var(--accent);
-      color: white;
-      padding: 14px 28px;
-      border-radius: 10px;
-      font-size: 1rem;
-      font-weight: 700;
-      border: none;
-      cursor: pointer;
-      width: 100%;
-      justify-content: center;
-    }
-
-    .download-btn:active {
-      background: #16a34a;
-      transform: scale(0.97);
-    }
-
-    .back-link {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      color: var(--primary);
-      font-weight: 500;
-      margin-bottom: 16px;
-      font-size: 0.95rem;
-      cursor: pointer;
-    }
-
-    /* ===== FOOTER ===== */
-    .footer {
-      background: var(--secondary);
-      color: rgba(255, 255, 255, 0.7);
-      text-align: center;
-      padding: 24px 16px;
-      margin-top: 30px;
-    }
-
-    .footer p {
-      font-size: 0.85rem;
-    }
-
-    /* ===== NO RESULT ===== */
-    .no-result {
-      text-align: center;
-      padding: 50px 20px;
-      color: var(--text-light);
-    }
-
-    .no-result h3 {
-      margin-bottom: 8px;
-      color: var(--text);
-    }
-
-    /* Tablet & Desktop */
-    @media (min-width: 600px) {
-      .article-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-      .header-inner {
-        height: 64px;
-      }
-      .search-box {
-        display: flex;
-        position: static;
-        width: 260px;
-        border-radius: 8px;
-        background: rgba(255, 255, 255, 0.1);
-      }
-      .menu-btn {
-        display: none;
-      }
-      .hero h1 {
-        font-size: 1.6rem;
-      }
-      .detail-img {
-        height: 260px;
-      }
-    }
-
-    @media (min-width: 900px) {
-      .article-grid {
-        grid-template-columns: repeat(3, 1fr);
-      }
-    }
-  </style>
+.footer {
+    text-align: center;
+    color: #8fa6c7;
+    font-size: 12px;
+    padding: 20px 5px;
+}
+</style>
 </head>
+
 <body>
 
-  <!-- HEADER -->
-  <header class="header">
-    <div class="header-inner">
-      <a href="#" class="logo" onclick="showHome(); return false;">
-        <div class="logo-icon">D</div>
-        DERRY <span>APK</span>
-      </a>
+<div class="container">
 
-      <div class="search-box" id="search-box">
-        <input type="text" id="search-input" placeholder="Cari game, APK, tutorial...">
-        <button type="button" aria-label="Cari">🔍</button>
-      </div>
+    <header class="header">
+        <div class="logo">DERRY APK</div>
+        <p>Tempat Download Aplikasi dan File Favoritmu</p>
+    </header>
 
-      <button class="menu-btn" id="menu-btn" aria-label="Menu">☰</button>
-    </div>
-  </header>
+    <section class="card">
+        <h1>🎉 SELAMAT DATANG!</h1>
 
-  <!-- NAVIGASI KATEGORI -->
-  <nav class="nav" id="main-nav">
-    <div class="nav-inner">
-      <a class="nav-link active" data-category="all">Semua</a>
-      <a class="nav-link" data-category="game">Game</a>
-      <a class="nav-link" data-category="aplikasi">Aplikasi</a>
-      <a class="nav-link" data-category="tutorial">Tutorial</a>
-    </div>
-  </nav>
+        <p class="center">
+            Terima kasih sudah berkunjung ke DERRY APK!
+            Sebelum mengunduh, mari hargai karya kreator
+            dan tetap bersikap sopan.
+        </p>
 
-  <!-- ==================== HALAMAN UTAMA ==================== -->
-  <div class="home-page" id="home-page">
-    <main class="main">
-      <section class="hero">
-        <h1>Download Game & APK Android</h1>
-        <p>Temukan game, aplikasi, dan tutorial Android terbaru. Gratis & update rutin.</p>
-      </section>
+        <div class="note">
+            <p class="center">
+                Semoga file yang tersedia bermanfaat
+                untuk kalian. ❤️
+            </p>
+        </div>
+    </section>
 
-      <h2 class="section-title">Artikel Terbaru</h2>
-      <div class="article-grid" id="article-grid">
-        <!-- diisi JavaScript -->
-      </div>
-    </main>
-  </div>
+    <section class="card">
+        <h2>📥 LINK DOWNLOAD ADA DI BAWAH</h2>
 
-  <!-- ==================== HALAMAN DETAIL ==================== -->
-  <div class="article-detail-page" id="detail-page">
-    <main class="main">
-      <div id="article-detail">
-        <!-- diisi JavaScript -->
-      </div>
-    </main>
-  </div>
+        <h2>⚡ Mau Download Lebih Praktis?</h2>
 
-  <!-- FOOTER -->
-  <footer class="footer">
-    <p>&copy; 2025 <strong>DERRY APK</strong>. Website gratis untuk berbagi informasi Android.</p>
-    <p style="margin-top: 6px; font-size: 0.8rem;">Dibuat dengan ❤️ menggunakan HTML, CSS & JavaScript</p>
-  </footer>
+        <p>
+            Tidak ingin repot mencari password di video
+            atau melewati banyak iklan? Kamu bisa memilih
+            link praktis dengan harga hanya:
+        </p>
 
-  <script>
-    // ===== 6 ARTIKEL CONTOH =====
-    const articles = [
-      // ===== GAME 1 =====
-      {
-        id: 1,
-        title: "Free Fire MAX APK (OB36) Terbaru 2025",
-        category: "game",
-        image: "https://picsum.photos/seed/freefire/600/350",
-        desc: "Download Free Fire MAX versi terbaru. Grafis lebih tajam, loading cepat, dan fitur eksklusif hanya di MAX.",
-        date: "20 Des 2025",
-        content: `
-          <p>Free Fire MAX adalah versi premium dari Free Fire. Game battle royale ini menampilkan grafis yang jauh lebih baik, efek visual keren, dan mode permainan eksklusif.</p>
-          <h3>Keunggulan Free Fire MAX</h3>
-          <ul>
-            <li>Grafis HD + efek bayangan realistis</li>
-            <li>Loading lebih cepat dibanding FF biasa</li>
-            <li>Mode permainan eksklusif MAX</li>
-            <li>Karakter dan bundle spesial</li>
-          </ul>
-          <h3>Cara Install</h3>
-          <ul>
-            <li>Download file APK di bawah</li>
-            <li>Aktifkan "Sumber Tidak Dikenal" di pengaturan</li>
-            <li>Install APK</li>
-            <li>Buka game dan login dengan akun Garena</li>
-          </ul>
-          <p><strong>Ukuran:</strong> ±1.8 GB &nbsp;|&nbsp; <strong>Versi:</strong> OB36</p>
-        `,
-        downloadUrl: "#"
-      },
-      // ===== GAME 2 =====
-      {
-        id: 2,
-        title: "Mobile Legends: Bang Bang APK Terbaru",
-        category: "game",
-        image: "https://picsum.photos/seed/mobilelegends/600/350",
-        desc: "Download Mobile Legends APK versi terbaru. Main MOBA 5v5 paling populer di Indonesia dengan update patch terbaru.",
-        date: "18 Des 2025",
-        content: `
-          <p>Mobile Legends: Bang Bang adalah game MOBA mobile paling digemari di Indonesia. Bertarung 5 lawan 5, pilih hero favorit, dan raih kemenangan bersama tim.</p>
-          <h3>Fitur Utama</h3>
-          <ul>
-            <li>Lebih dari 120 hero unik</li>
-            <li>Mode Ranked, Classic, Brawl, dan Custom</li>
-            <li>Sistem skin dan battle pass</li>
-            <li>Update patch rutin setiap minggu</li>
-          </ul>
-          <h3>Cara Install</h3>
-          <ul>
-            <li>Download APK resmi dari tombol di bawah</li>
-            <li>Install dan buka aplikasi</li>
-            <li>Login dengan akun Moonton / Facebook / Google</li>
-            <li>Download resource tambahan di dalam game</li>
-          </ul>
-          <p><strong>Ukuran:</strong> ±1.2 GB &nbsp;|&nbsp; <strong>Update:</strong> Patch terbaru</p>
-        `,
-        downloadUrl: "#"
-      },
-      // ===== APLIKASI 1 =====
-      {
-        id: 3,
-        title: "CapCut Pro APK Unlock Semua Fitur",
-        category: "aplikasi",
-        image: "https://picsum.photos/seed/capcutpro/600/350",
-        desc: "CapCut Pro APK unlock semua fitur premium. Edit video profesional tanpa watermark dan tanpa berlangganan.",
-        date: "16 Des 2025",
-        content: `
-          <p>CapCut adalah aplikasi edit video terbaik dari ByteDance. Versi Pro membuka seluruh fitur premium secara gratis sehingga kamu bisa menghasilkan video berkualitas tinggi tanpa batasan.</p>
-          <h3>Fitur yang Terbuka</h3>
-          <ul>
-            <li>Tanpa watermark</li>
-            <li>Efek dan transisi premium</li>
-            <li>Export resolusi 1080p & 4K</li>
-            <li>Template Pro dan font eksklusif</li>
-            <li>Auto caption & voice effect</li>
-          </ul>
-          <h3>Cara Install</h3>
-          <ul>
-            <li>Uninstall CapCut versi biasa (jika ada)</li>
-            <li>Download dan install CapCut Pro APK</li>
-            <li>Buka aplikasi dan langsung pakai</li>
-          </ul>
-          <p><strong>Ukuran:</strong> ±180 MB &nbsp;|&nbsp; <strong>Android:</strong> 5.0 ke atas</p>
-        `,
-        downloadUrl: "#"
-      },
-      // ===== APLIKASI 2 =====
-      {
-        id: 4,
-        title: "Spotify Premium APK Mod 2025",
-        category: "aplikasi",
-        image: "https://picsum.photos/seed/spotifymusic/600/350",
-        desc: "Spotify Premium APK mod. Dengarkan musik tanpa iklan, skip unlimited, download offline, dan kualitas audio tinggi.",
-        date: "14 Des 2025",
-        content: `
-          <p>Spotify adalah layanan streaming musik terbesar di dunia. Versi mod ini membuka fitur Premium tanpa perlu membayar langganan bulanan.</p>
-          <h3>Fitur Premium yang Dibuka</h3>
-          <ul>
-            <li>Tanpa iklan sama sekali</li>
-            <li>Skip lagu unlimited</li>
-            <li>Download lagu untuk didengar offline</li>
-            <li>Kualitas audio High & Very High</li>
-            <li>Putar lagu sesuai keinginan (bukan shuffle)</li>
-          </ul>
-          <h3>Cara Install</h3>
-          <ul>
-            <li>Uninstall Spotify resmi dari Play Store</li>
-            <li>Download Spotify Premium APK</li>
-            <li>Install dan login dengan akun Spotify kamu</li>
-            <li>Nikmati semua fitur Premium</li>
-          </ul>
-          <p><strong>Ukuran:</strong> ±45 MB &nbsp;|&nbsp; <strong>Android:</strong> 5.0 ke atas</p>
-        `,
-        downloadUrl: "#"
-      },
-      // ===== TUTORIAL 1 =====
-      {
-        id: 5,
-        title: "Cara Install APK di Android 13/14/15",
-        category: "tutorial",
-        image: "https://picsum.photos/seed/androidinstall/600/350",
-        desc: "Panduan lengkap cara install file APK di HP Android versi terbaru. Cocok untuk pemula yang baru pertama kali.",
-        date: "12 Des 2025",
-        content: `
-          <p>Mulai Android 8 ke atas, cara install APK sedikit berubah karena ada pengaturan keamanan tambahan. Ikuti langkah di bawah ini agar berhasil.</p>
-          <h3>Langkah-langkah Install APK</h3>
-          <ul>
-            <li>Download file APK yang ingin diinstall</li>
-            <li>Buka pengaturan HP → Keamanan / Privasi</li>
-            <li>Aktifkan "Install aplikasi tidak dikenal" atau "Sumber tidak dikenal"</li>
-            <li>Buka file manager → temukan file APK</li>
-            <li>Ketuk file APK → pilih Install</li>
-            <li>Tunggu proses selesai lalu buka aplikasinya</li>
-          </ul>
-          <h3>Tips Tambahan</h3>
-          <ul>
-            <li>Pastikan file APK berasal dari sumber terpercaya</li>
-            <li>Scan dengan Google Play Protect jika ragu</li>
-            <li>Jangan install APK yang meminta izin berlebihan</li>
-          </ul>
-          <p>Tutorial ini berlaku untuk Android 13, 14, dan 15.</p>
-        `,
-        downloadUrl: "#"
-      },
-      // ===== TUTORIAL 2 =====
-      {
-        id: 6,
-        title: "Cara Menghilangkan Iklan di Aplikasi Android",
-        category: "tutorial",
-        image: "https://picsum.photos/seed/adblockandroid/600/350",
-        desc: "Tutorial mudah menghilangkan iklan mengganggu di aplikasi Android tanpa root. Pakai DNS pribadi atau aplikasi blocker.",
-        date: "10 Des 2025",
-        content: `
-          <p>Iklan di aplikasi sering mengganggu. Ada beberapa cara mudah menghilangkannya tanpa harus root HP.</p>
-          <h3>Cara 1: Gunakan DNS Pribadi (Paling Mudah)</h3>
-          <ul>
-            <li>Buka Pengaturan → Jaringan & internet → DNS pribadi</li>
-            <li>Pilih "Nama host penyedia DNS pribadi"</li>
-            <li>Isi: <strong>dns.adguard.com</strong></li>
-            <li>Simpan dan aktifkan</li>
-          </ul>
-          <h3>Cara 2: Aplikasi Blokir Iklan</h3>
-          <ul>
-            <li>Download aplikasi AdGuard atau Blokada</li>
-            <li>Aktifkan proteksi di dalam aplikasi</li>
-            <li>Izin VPN akan diminta (aman, hanya untuk memfilter iklan)</li>
-          </ul>
-          <h3>Cara 3: Browser tanpa Iklan</h3>
-          <ul>
-            <li>Gunakan Brave Browser atau Firefox + uBlock Origin</li>
-            <li>Sangat efektif untuk browsing website</li>
-          </ul>
-          <p><strong>Catatan:</strong> Metode di atas tidak menghilangkan iklan di dalam game yang memakai sistem sendiri.</p>
-        `,
-        downloadUrl: "#"
-      }
-    ];
+        <div class="price center">Rp2.000 SAJA!</div>
 
-    // ===== HE
+        <p class="center">
+            Murah, praktis, dan hemat waktu.
+            Cuma 2 ribu, lho! 😁
+        </p>
+
+        <a class="download-btn"
+           href="https://move2link.co/b957a78"
+           target="_blank"
+           rel="noopener noreferrer">
+            💎 LINK PREMIUM — Rp2.000
+        </a>
+    </section>
+
+    <section class="card">
+        <h2>🔐 LINK MEDIAFIRE BERPASSWORD</h2>
+
+        <p>
+            Ingin menggunakan link alternatif?
+            Silakan pilih link di bawah ini.
+            Password mengikuti informasi yang tersedia
+            pada sumber video.
+        </p>
+
+        <div class="alternative">
+            <p><b>📦 LINK 1 — MEDIAFIRE</b></p>
+
+            <a class="download-btn"
+               href="https://sfl.gl/FshUI"
+               target="_blank"
+               rel="noopener noreferrer">
+                DOWNLOAD LINK 1
+            </a>
+        </div>
+    </section>
+
+    <section class="card">
+        <h2>⭐ REKOMENDASI DARI DERRY APK</h2>
+
+        <p>
+            Menurut saya, link premium lebih praktis
+            karena kamu tidak perlu repot mencari
+            password di video dan melewati iklan tambahan.
+        </p>
+
+        <br>
+
+        <p>
+            Tapi semuanya kembali ke pilihan masing-masing.
+            Silakan pilih link yang paling nyaman digunakan.
+        </p>
+
+        <div class="note">
+            <p class="center">
+                Terima kasih sudah mendukung DERRY APK! ❤️
+                <br>
+                Selamat mengunduh dan semoga bermanfaat!
+            </p>
+        </div>
+    </section>
+
+    <footer class="footer">
+        © 2026 DERRY APK. All Rights Reserved.
+    </footer>
+
+</div>
+
+</body>
+</html>
